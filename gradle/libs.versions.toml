@@ -33,7 +33,7 @@ gms-google-services = "4.4.4"
 # TODO: Update Compose libraries. There is currently a conflicing issue with the HorizontalPager
 compose-androidx-ui = "1.9.5"
 compose-compiler = "1.5.15"
-composeNavigation = "2.9.6"
+composeNavigation = "2.9.8"
 compose-jb = "1.9.3"
 
 splashscreen = "1.2.0"
